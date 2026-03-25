@@ -1,0 +1,13 @@
+<doctype html>
+<header>
+  <h1>Indian Cuisines</h1>
+  <div>
+    <img src="images/cover.jpg">
+    <p id="description">The traditional food of India has been widely appreciated for its fabulous use of herbs and spices. Indian cuisine is known for its large assortment dishes. The cooking style varies from region to region and is largely divided into South Indian & North Indian cuisine. India is quite famous for its diverse multi cuisine available in a large number of restaurants and hotel resorts, which is reminiscent of unity in diversity.</p>
+  </div>
+</header>
+<div class="parent-element" style="position:absolute; width: 200px; height: 200px; border: 1px solid;">
+    <div class="child-element"
+        style="position:relative; width: 100px; height: 100px; background-color: blue; color: white; top: 40px; left: 40px;">
+    </div>
+</div>
